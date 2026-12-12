@@ -1,0 +1,142 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4072264140255225169
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 557189391375472272, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 5358733659526145297, guid: cb00101df68491947a9edb0d5d3052c1, type: 3}
+    - target: {fileID: 557189391375472272, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 113382459905adf40b6ac88a6948cc23, type: 2}
+    - target: {fileID: 1183449368129796951, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: looping
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2059623057136741137, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_BoundingSphereOverride.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3607898334157458469, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4800777459396800417, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_Name
+      value: TreeGroundSlam Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -141.46
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 50.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 161.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7237223999994934837, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 7283193300182893523, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7519574430264261953, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_Name
+      value: SpikeVine
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657595795499851923, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.b
+      value: 0.18064356
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657595795499851923, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657595795499851923, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: InitialModule.startColor.maxColor.r
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4800777459396800417, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4450757255098265936}
+  m_SourcePrefab: {fileID: 100100000, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+--- !u!198 &2949825075428204038 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 1183449368129796951, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+  m_PrefabInstance: {fileID: 4072264140255225169}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &5625326658810323646 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 8544096374698133487, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+  m_PrefabInstance: {fileID: 4072264140255225169}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &5964639908498916802 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 7657595795499851923, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+  m_PrefabInstance: {fileID: 4072264140255225169}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &8799012230117264112 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4800777459396800417, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+  m_PrefabInstance: {fileID: 4072264140255225169}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4450757255098265936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8799012230117264112}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3da467db10fb264c95cbe7e026412ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PooledParticleEffect
+  particleSystems:
+  - {fileID: 5625326658810323646}
+  - {fileID: 2949825075428204038}
+  - {fileID: 5964639908498916802}

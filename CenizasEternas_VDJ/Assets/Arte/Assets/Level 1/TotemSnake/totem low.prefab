@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8444456483339652862
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.0399933
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.021820754
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 4.2489986
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7635826562936255635, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_StaticShadowCaster
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -7635826562936255635, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 72f12989e8dd4e246ac5b82523b44743, type: 2}
+    - target: {fileID: 919132149155446097, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_Name
+      value: totem low
+      objectReference: {fileID: 0}
+    - target: {fileID: 8164078558771037576, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8797660390539417876}
+  m_SourcePrefab: {fileID: 100100000, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+--- !u!1 &8787039367357625263 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 3b28b037248814b4a994816723bf8205, type: 3}
+  m_PrefabInstance: {fileID: 8444456483339652862}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &8797660390539417876
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8787039367357625263}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.44137406, y: 1.874682, z: 0.79133713}
+  m_Center: {x: 0.0101469755, y: 1.0093708, z: 0.07633965}

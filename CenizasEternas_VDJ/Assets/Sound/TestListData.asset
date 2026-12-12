@@ -1,0 +1,223 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10c620634daba464ea865f3e1317de2c, type: 3}
+  m_Name: TestListData
+  m_EditorClassIdentifier: Assembly-CSharp::AudioListData
+  ListOfMusicSounds:
+  - List_name: Menu
+    sounds:
+    - name: Test_1
+      Volume: 1
+      clip: {fileID: 8300000, guid: db0a4b2d5d00b644fbd93bc9981f9096, type: 3}
+    - name: Music_1
+      Volume: 1
+      clip: {fileID: 8300000, guid: f877112cad6e90f459c329f873839f98, type: 3}
+  - List_name: Nivel_1
+    sounds:
+    - name: Nivel 1 Test
+      Volume: 0
+      clip: {fileID: 8300000, guid: 052775571cc046d448f5276c07d28ddb, type: 3}
+  - List_name: Nivel_2
+    sounds: []
+  - List_name: Nivel_3
+    sounds:
+    - name: Nivel 3 Test
+      Volume: 0
+      clip: {fileID: 8300000, guid: 1d344f7cec6c73947886f0e23058bef9, type: 3}
+  - List_name: Nivel_4
+    sounds: []
+  - List_name: Level Selector
+    sounds:
+    - name: Level Selector Test
+      Volume: 0
+      clip: {fileID: 8300000, guid: 67d9e6c0a82cc1b48ab9254ce43366cb, type: 3}
+  ListOfAmbientSounds:
+  - List_name: Ambiente General
+    sounds:
+    - name: Test_2
+      Volume: 0.1
+      clip: {fileID: 8300000, guid: 8e47917d8bbc4224ebdaed1dbdf0517e, type: 3}
+    - name: Nivel 1
+      Volume: 0.2
+      clip: {fileID: 8300000, guid: 103614503036ec14c8e6e4fa8ffc4a9a, type: 3}
+    - name: Nivel 3
+      Volume: 0.2
+      clip: {fileID: 8300000, guid: 2564f753b1adb3547b41667bc6812783, type: 3}
+  ListOfSFXSounds:
+  - List_name: Player
+    sounds:
+    - name: Atack_1
+      Volume: 2
+      clip: {fileID: 8300000, guid: 6ff2aba4489022349b8c01468091b0a7, type: 3}
+    - name: Atack_2
+      Volume: 2
+      clip: {fileID: 8300000, guid: 6ff2aba4489022349b8c01468091b0a7, type: 3}
+    - name: Die
+      Volume: 1
+      clip: {fileID: 8300000, guid: 432eee689357ffa478a793d3a33691f3, type: 3}
+    - name: Step_1
+      Volume: 0.75
+      clip: {fileID: 8300000, guid: 1dcafedb8ec400a4eb03d0d2e8d7dd11, type: 3}
+    - name: Step_2
+      Volume: 0.75
+      clip: {fileID: 8300000, guid: a1ece6ec9662a0445967d48093fd409b, type: 3}
+    - name: Telekinesis
+      Volume: 1
+      clip: {fileID: 8300000, guid: 25c1d023b0007c74cb5a9eea7781a436, type: 3}
+    - name: Player_Death
+      Volume: 0.5
+      clip: {fileID: 8300000, guid: d59fcacffc98d20408b1ee6451e2bd7b, type: 3}
+    - name: Launch
+      Volume: 0.5
+      clip: {fileID: 8300000, guid: d3a813a901d91a74aa063882808b6e24, type: 3}
+    - name: Aterrizar
+      Volume: 1
+      clip: {fileID: 8300000, guid: 173a8846fe9622648ba7b01c785b62b5, type: 3}
+    - name: Dash
+      Volume: 1
+      clip: {fileID: 8300000, guid: 8d795047129c6544baaf144b5e3d9bcc, type: 3}
+    - name: Flecha
+      Volume: 0.25
+      clip: {fileID: 8300000, guid: 03a307752d34de5479be1aa0c9826f92, type: 3}
+    - name: Saltar
+      Volume: 1
+      clip: {fileID: 8300000, guid: f7f985999775c5c48a3df0ecea52a978, type: 3}
+    - name: Planear
+      Volume: 0.5
+      clip: {fileID: 8300000, guid: 8f20287e9906f9347868849a683e7726, type: 3}
+    - name: Rebotar
+      Volume: 0.5
+      clip: {fileID: 8300000, guid: b7814cac1a6ec48479a781dc763baf1f, type: 3}
+    - name: Escalar
+      Volume: 0.5
+      clip: {fileID: 8300000, guid: 0d55e5015ed8a0b46b8634501a76221f, type: 3}
+  - List_name: UI
+    sounds:
+    - name: Click
+      Volume: 1
+      clip: {fileID: 8300000, guid: 54212b077afef5545ae948d7f38ff553, type: 3}
+    - name: UI_Select
+      Volume: 1
+      clip: {fileID: 8300000, guid: e10bc033de70fcd43aca7f4de513865f, type: 3}
+    - name: TutoIndicator
+      Volume: 2
+      clip: {fileID: 8300000, guid: a6d0852137cfe4a46a00149134d3d5d3, type: 3}
+    - name: Tomar Vida
+      Volume: 1
+      clip: {fileID: 8300000, guid: 6ca13968639dafd419ffee711cde5ff2, type: 3}
+    - name: Kasha Alma
+      Volume: 1
+      clip: {fileID: 8300000, guid: ae96883be68105542be18866411d4778, type: 3}
+  - List_name: Traps
+    sounds:
+    - name: SnakeToClose
+      Volume: 0
+      clip: {fileID: 8300000, guid: 82c51f62cfeb8ba4ab31d42253661b77, type: 3}
+    - name: Spikes
+      Volume: 0
+      clip: {fileID: 8300000, guid: 166e98f8e66255a4e951af9e8789ee77, type: 3}
+    - name: Fireball
+      Volume: 0.5
+      clip: {fileID: 8300000, guid: 998ff6ef216d445429425699b583e10d, type: 3}
+  - List_name: Puzzle Efects
+    sounds:
+    - name: PuzzleSolved
+      Volume: 0.45
+      clip: {fileID: 8300000, guid: ee6814d98baaea14aad31663b0e901c1, type: 3}
+    - name: PuzzleError
+      Volume: 0.45
+      clip: {fileID: 8300000, guid: 8700373c7cede4a4ab5b9e3658c880a6, type: 3}
+  - List_name: Efectos de nivel
+    sounds:
+    - name: Destruir Jarron
+      Volume: 0.3
+      clip: {fileID: 8300000, guid: 4c1e20e4aae0f0e4fb2570249613f7d8, type: 3}
+    - name: Fuego de linterna
+      Volume: 0.5
+      clip: {fileID: 8300000, guid: 53b110a4ac7dc0c489aea6a8b42e82c3, type: 3}
+    - name: Portal
+      Volume: 0.5
+      clip: {fileID: 8300000, guid: 92165e7828352b14ea4e166040186d2d, type: 3}
+    - name: Moneda
+      Volume: 1
+      clip: {fileID: 8300000, guid: 4b4e88538cda89b4b879f5c8d5fb4ff4, type: 3}
+    - name: Trofeo
+      Volume: 1
+      clip: {fileID: 8300000, guid: c6abc80ea9bdaaa48933561aa911a5d2, type: 3}
+  ListOfADRSounds:
+  - List_name: Golem
+    sounds:
+    - name: Enemy1_Step
+      Volume: 1
+      clip: {fileID: 8300000, guid: 8733dd268d6bbb0408827c9ef89216aa, type: 3}
+    - name: Enemy1_Atack
+      Volume: 1
+      clip: {fileID: 8300000, guid: f64a651e64ac52846a507b0571d6ac47, type: 3}
+    - name: "Enemy1_RecibirDa\xF1o"
+      Volume: 1
+      clip: {fileID: 8300000, guid: e9d8a88ca4a17224c871874c6d73ab0d, type: 3}
+    - name: Enemy1_Morir
+      Volume: 1
+      clip: {fileID: 8300000, guid: e9d8a88ca4a17224c871874c6d73ab0d, type: 3}
+    - name: "Enemy1_RecibirDa\xF1o_Madera"
+      Volume: 1
+      clip: {fileID: 8300000, guid: 3821fd7d0dfa45b46844425681ddb593, type: 3}
+  - List_name: Murcielago
+    sounds:
+    - name: Enemy2_Step
+      Volume: 1
+      clip: {fileID: 8300000, guid: c275a321e58fc7f4a8806fcd96c0da0a, type: 3}
+    - name: Enemy2_Morir
+      Volume: 1
+      clip: {fileID: 8300000, guid: 48800fb4e02920146a4a896911d516d2, type: 3}
+    - name: "Enemy2_RecibirDa\xF1o"
+      Volume: 1
+      clip: {fileID: 8300000, guid: e4ba4a6f540d0bb46b9069d44498764b, type: 3}
+    - name: Enemy2_Atacar
+      Volume: 1
+      clip: {fileID: 8300000, guid: 83fa951afe1e12e42b8815e5b69c8101, type: 3}
+  - List_name: Tortuga
+    sounds:
+    - name: Enemy3_Step_1
+      Volume: 1
+      clip: {fileID: 8300000, guid: c6fcab04e75eb8f4ab1612c7435fdeaa, type: 3}
+    - name: Enemy3_Step_2
+      Volume: 1
+      clip: {fileID: 8300000, guid: dd6ce34a21b70c64aa845ba37252ddb0, type: 3}
+    - name: Enemy3_Morir
+      Volume: 1
+      clip: {fileID: 8300000, guid: 46728161838fb0548990773cb136cdd4, type: 3}
+    - name: Enemy3_Atacar
+      Volume: 1
+      clip: {fileID: 8300000, guid: 3354e752371297149bf5c36c8810ee94, type: 3}
+    - name: "Enemy3_RecibirDa\xF1o"
+      Volume: 1
+      clip: {fileID: 8300000, guid: 60d47843592ecf447a601c8eaa87cbac, type: 3}
+  - List_name: Traps
+    sounds:
+    - name: Spikes
+      Volume: 1
+      clip: {fileID: 8300000, guid: 166e98f8e66255a4e951af9e8789ee77, type: 3}
+    - name: Fireball
+      Volume: 1
+      clip: {fileID: 8300000, guid: 998ff6ef216d445429425699b583e10d, type: 3}
+  - List_name: Extra
+    sounds:
+    - name: "Recibir Da\xF1o Mu\xF1eco"
+      Volume: 1
+      clip: {fileID: 8300000, guid: 6e1f6975da56e8b44a8e9e30adc34d5b, type: 3}
+    - name: Plataforma destructible
+      Volume: 0.3
+      clip: {fileID: 8300000, guid: 5e429167760613f42b56fd14d40fff10, type: 3}
+    - name: "Mu\xF1eco Morir"
+      Volume: 1.5
+      clip: {fileID: 8300000, guid: 530ded942a8a8214bbfbfa222d492d87, type: 3}

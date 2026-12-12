@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "Test",
+    "maps": [
+        {
+            "name": "Test",
+            "id": "63a689a3-9592-4e78-a1c6-8bb4e09487d7",
+            "actions": [
+                {
+                    "name": "Try",
+                    "type": "Button",
+                    "id": "7bde0469-e1a5-4af9-8b0b-f71e7007b124",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "40925839-c156-4722-b8b7-163362db3c5b",
+                    "path": "<Keyboard>/k",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Try",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

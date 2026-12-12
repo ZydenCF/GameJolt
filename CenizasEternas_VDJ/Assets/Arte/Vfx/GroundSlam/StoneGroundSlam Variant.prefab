@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2319841683970735838
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4800777459396800417, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_Name
+      value: StoneGroundSlam Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -129.69
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 50.68
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 160.73
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4948497104025506224, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7283193300182893523, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4800777459396800417, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -885178228069666731}
+  m_SourcePrefab: {fileID: 100100000, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+--- !u!198 &3485169656693605769 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 1183449368129796951, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+  m_PrefabInstance: {fileID: 2319841683970735838}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &5365059796287561293 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 7657595795499851923, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+  m_PrefabInstance: {fileID: 2319841683970735838}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &6242835544962627889 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 8544096374698133487, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+  m_PrefabInstance: {fileID: 2319841683970735838}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7110746281642054015 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4800777459396800417, guid: 53891ee02c3ac4245b0bb4a9337c910c, type: 3}
+  m_PrefabInstance: {fileID: 2319841683970735838}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-885178228069666731
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7110746281642054015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3da467db10fb264c95cbe7e026412ea, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PooledVisualEffect
+  particleSystems:
+  - {fileID: 6242835544962627889}
+  - {fileID: 3485169656693605769}
+  - {fileID: 5365059796287561293}

@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8940066979724740522
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Lava
+  m_Shader: {fileID: -6465566751694194690, guid: ac2f3bb2578095045884f48ccb646ae5, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Noise_0:
+        m_Texture: {fileID: 2800000, guid: bb49678e8faee1c4caa91d84fe8cc308, type: 3}
+        m_Scale: {x: 0.1, y: 0.1}
+        m_Offset: {x: 0.01, y: 0.025}
+    - _Noise_1:
+        m_Texture: {fileID: 2800000, guid: 192b093e5403dbd4ab4b5d602ccae973, type: 3}
+        m_Scale: {x: 0.1, y: 0.1}
+        m_Offset: {x: 0.025, y: 0.01}
+    - _Noise_A:
+        m_Texture: {fileID: 2800000, guid: bb49678e8faee1c4caa91d84fe8cc308, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Noise_B:
+        m_Texture: {fileID: 2800000, guid: 192b093e5403dbd4ab4b5d602ccae973, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Height: 0.45
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    m_Colors:
+    - _ColorA: {r: 1, g: 0.15294118, b: 0, a: 0}
+    - _ColorB: {r: 0.509434, g: 0, b: 0.0439512, a: 0}
+    - _ColorC: {r: 67.79352, g: 7.345445, b: 0, a: 0}
+    - _ColorGradient: {r: -0.04, g: 0.22, b: 1.54, a: 0}
+    - _Gradient: {r: -0.2, g: 1, b: 0, a: 0}
+    - _Noise_A_Speed: {r: 0.01, g: 0.01, b: 0.01, a: 0.01}
+    - _Noise_B_Speed: {r: 0.01, g: 0.01, b: 0.01, a: 0.01}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

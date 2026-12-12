@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f913d9d541d048142b5c490ee6bdae4f, type: 3}
+  m_Name: ApallimayIdleAudioEvent
+  m_EditorClassIdentifier: Assembly-CSharp::AudioEventSO
+  clips:
+  - {fileID: 8300000, guid: d5804d039de26b74cadd5afa841ad8d0, type: 3}
+  volumeRange: {x: 0.4, y: 0.4}
+  pitchRange: {x: 0.7, y: 0.7}
+  overrideSpatialBlend: 1
+  spatialBlend: 1
+  mixerGroup: {fileID: -1568307206188679834, guid: 2904fb6b5c8a35a49a046d7bfc4eb87b, type: 2}
+  loop: 1
+  priority: 128

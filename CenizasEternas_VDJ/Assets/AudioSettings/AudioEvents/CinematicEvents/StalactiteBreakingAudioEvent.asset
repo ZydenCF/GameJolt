@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f913d9d541d048142b5c490ee6bdae4f, type: 3}
+  m_Name: StalactiteBreakingAudioEvent
+  m_EditorClassIdentifier: Assembly-CSharp::AudioEventSO
+  clips:
+  - {fileID: 8300000, guid: 430770b00fefa63498b015f7cbec5dc6, type: 3}
+  - {fileID: 8300000, guid: 384263eec30680c41af8b5c41ed8861d, type: 3}
+  - {fileID: 8300000, guid: d6f34b6e298d43444a3d1569790a202b, type: 3}
+  - {fileID: 8300000, guid: 640166ae59da5dd47aa6044343e712d9, type: 3}
+  - {fileID: 8300000, guid: 9a2ec4aeb4d1cb54393552e782f66657, type: 3}
+  - {fileID: 8300000, guid: f358a56ace6950645bd52545d3580c61, type: 3}
+  - {fileID: 8300000, guid: 5798565c947201143863a5634c6e4fc1, type: 3}
+  - {fileID: 8300000, guid: c647c1adb6371954ea91b4ac6754dcc5, type: 3}
+  - {fileID: 8300000, guid: c647c1adb6371954ea91b4ac6754dcc5, type: 3}
+  - {fileID: 8300000, guid: 2cbdcd59de979964c9ca8f8d83c95e66, type: 3}
+  - {fileID: 8300000, guid: 2d67b25612c5fa9459862b46747a936e, type: 3}
+  - {fileID: 8300000, guid: 6d389b11408197045b80f6704ac43cf1, type: 3}
+  volumeRange: {x: 0.1, y: 0.1}
+  pitchRange: {x: 0.6, y: 0.6}
+  overrideSpatialBlend: 1
+  spatialBlend: 1
+  mixerGroup: {fileID: -1568307206188679834, guid: 2904fb6b5c8a35a49a046d7bfc4eb87b, type: 2}
+  loop: 0
+  priority: 128

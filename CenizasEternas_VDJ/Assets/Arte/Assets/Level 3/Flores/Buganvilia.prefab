@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3379733095042318658
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -45.01
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 6.77
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -34.84
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9858163
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.15019222
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.05848652
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.04677633
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 17.553
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -6.097
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 4.491
+      objectReference: {fileID: 0}
+    - target: {fileID: -1080108591115838597, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fd567815b5f71fa49b4e4dac4ce54fac, type: 2}
+    - target: {fileID: 919132149155446097, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: m_Name
+      value: Buganvilia
+      objectReference: {fileID: 0}
+    - target: {fileID: 3962515762071865340, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fd567815b5f71fa49b4e4dac4ce54fac, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 16e8b9be8862c2e4abfd317e9ac72053, type: 3}

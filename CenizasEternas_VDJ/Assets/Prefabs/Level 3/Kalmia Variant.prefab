@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &5964232761458779123
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 4696618067801392822, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -73.58
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696618067801392822, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 24.34
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696618067801392822, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 20.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696618067801392822, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.8493812
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696618067801392822, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.32347262
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696618067801392822, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.3184663
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696618067801392822, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.2692513
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696618067801392822, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 46.137
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696618067801392822, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -31.962
+      objectReference: {fileID: 0}
+    - target: {fileID: 4696618067801392822, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 21.269
+      objectReference: {fileID: 0}
+    - target: {fileID: 5361092885134154764, guid: 710422067d7398543999eebd5a77d80d, type: 3}
+      propertyPath: m_Name
+      value: Kalmia Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 710422067d7398543999eebd5a77d80d, type: 3}

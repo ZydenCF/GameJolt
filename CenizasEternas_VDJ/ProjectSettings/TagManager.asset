@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Climbable
+  - Ground
+  - Damage
+  - Arrow
+  - Door
+  - MovingPlatform
+  - TorchProjectile
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Enemy
+  - Player
+  - UseTelekinetik
+  - ClimbSurface
+  - PuzzleInteractable
+  - Damagable
+  - UseLess
+  - LevelChangeDetector
+  - Recolectable
+  - PlatePuzzleInteractable
+  - BouncePlatform
+  - 
+  - TransparentObj
+  - 
+  - Repel
+  - WaterSurface
+  - WaterRipples
+  - Waterfall
+  - WaterSplash
+  - EnemysGround
+  - 
+  - LayerMask
+  - SeeThrough
+  - Wall
+  - Checkpoint
+  - Lava
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default

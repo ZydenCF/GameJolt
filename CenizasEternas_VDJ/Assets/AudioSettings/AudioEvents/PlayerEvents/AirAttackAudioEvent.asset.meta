@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 107e8bbc37f3e314d8ae4c6a472fcdb8
+labels:
+- Audio
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: audios
+  assetBundleVariant: player
